@@ -4,7 +4,7 @@
 
 **1)**
   AndroidStudio Gradle error: could not reserve enough space for object heap.
-The solution is not easy to find but it's easy to resolve.
+
 #
 
 **Method 1:**
